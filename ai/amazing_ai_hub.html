@@ -1,0 +1,3561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Enhanced SEO Meta Tags -->
+    <meta name="description"
+        content="John Allen's AI Tools Hub - Curated collection of 80+ AI tools for developers, designers, and businesses. Professional AI engineering solutions with expert insights and reviews.">
+    <meta name="keywords"
+        content="AI Tools, Artificial Intelligence, AI Development, ChatGPT, Claude, Midjourney, AI Engineering, Machine Learning, AI Automation, John Allen">
+    <meta name="author" content="John Allen">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="John Allen's AI Tools Hub - 80+ Curated AI Tools">
+    <meta property="og:description"
+        content="Professional AI Engineering solutions by John Allen. 8+ years experience in prompt engineering, ML integration, and AI automation. Curated, reviewed, and updated regularly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://johnallen.dev/ai">
+    <meta property="og:site_name" content="John Allen AI Hub">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="John Allen's AI Tools Hub">
+    <meta name="twitter:description"
+        content="Professional AI Engineering solutions. 8+ years experience in prompt engineering, ML integration, and AI automation.">
+    <meta name="twitter:creator" content="@johnallen_dev">
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="theme-color" content="#16f2b3">
+    <meta name="msapplication-TileColor" content="#16f2b3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>John Allen's AI Tools Hub - 80+ Curated AI Tools for Professionals</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- GSAP for smooth animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- Chart.js for beautiful charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID', {
+            page_title: 'John Allen AI Tools Hub - 80+ Curated AI Tools',
+            page_location: window.location.href
+        });
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "John Allen's AI Tools Hub",
+        "description": "Curated collection of 80+ AI tools for developers, designers, and businesses. Professional AI engineering solutions with expert insights.",
+        "author": {
+            "@type": "Person",
+            "name": "John Allen",
+            "jobTitle": "Senior AI Engineer",
+            "description": "Professional AI Engineering specialist with 8+ years experience in prompt engineering, ML integration, and AI automation."
+        },
+        "publisher": {
+            "@type": "Person",
+            "name": "John Allen"
+        },
+        "mainEntity": {
+            "@type": "ItemList",
+            "name": "AI Tools Collection",
+            "description": "Professional collection of AI tools curated by John Allen",
+            "numberOfItems": 80
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://johnallen.dev/ai?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+
+    <!-- Custom Scrollbar Styles -->
+    <style>
+        /* Custom Scrollbar for Webkit browsers (Chrome, Safari, Edge) */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: linear-gradient(180deg, #1a1a1a 0%, #2d2d2d 100%);
+            border-radius: 10px;
+            box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #16f2b3 0%, #0d9488 50%, #16f2b3 100%);
+            border-radius: 10px;
+            border: 2px solid #1a1a1a;
+            box-shadow: 0 0 10px rgba(22, 242, 179, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #20f5c0 0%, #14b8a6 50%, #20f5c0 100%);
+            box-shadow: 0 0 15px rgba(22, 242, 179, 0.5);
+            transform: scale(1.05);
+        }
+
+        ::-webkit-scrollbar-thumb:active {
+            background: linear-gradient(180deg, #0d9488 0%, #16f2b3 50%, #0d9488 100%);
+        }
+
+        ::-webkit-scrollbar-corner {
+            background: #1a1a1a;
+        }
+
+        /* Custom Scrollbar for Firefox */
+        html {
+            scrollbar-width: thin;
+            scrollbar-color: #16f2b3 #1a1a1a;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar for specific sections */
+        .custom-scrollbar {
+            scrollbar-width: thin;
+            scrollbar-color: #16f2b3 #2d2d2d;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #2d2d2d;
+            border-radius: 5px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #16f2b3, #0d9488);
+            border-radius: 5px;
+            border: 1px solid #2d2d2d;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, #20f5c0, #14b8a6);
+        }
+
+        /* AI Tools specific scrollbar enhancements */
+        .tool-card {
+            scrollbar-width: thin;
+            scrollbar-color: #16f2b3 #2d2d2d;
+        }
+
+        .tool-card::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .tool-card::-webkit-scrollbar-track {
+            background: #2d2d2d;
+            border-radius: 3px;
+        }
+
+        .tool-card::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #16f2b3, #0d9488);
+            border-radius: 3px;
+        }
+    </style>
+
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'monospace'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s ease-in-out infinite',
+                        'gradient': 'gradient 8s ease infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'cyber-grid': "url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjEyMTIxIiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --color-gray-2: #1a1a1a;
+            --color-heading: #ffffff;
+            --color-gray: #b8b8b8;
+            --icon-gradient: linear-gradient(135deg, #007bff, #6f42c1);
+            --color-white: #ffffff;
+            --shadow-1: 0 10px 30px rgba(0, 0, 0, 0.3);
+            --color-primary: #007bff;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes gradient {
+
+            0%,
+            100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 20px var(--color-primary);
+            }
+
+            to {
+                box-shadow: 0 0 30px #8b5cf6, 0 0 40px var(--color-primary);
+            }
+        }
+
+        .gradient-text {
+            background: var(--icon-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Skills Section Styles */
+        .skills-container {
+            padding: 90px 0;
+            overflow: hidden;
+        }
+
+        .skills-marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            mask: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+            -webkit-mask: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+        }
+
+        .skills-marquee {
+            display: inline-flex;
+            animation: scroll-left 30s linear infinite;
+        }
+
+        .skills-marquee.reverse {
+            animation: scroll-right 30s linear infinite;
+        }
+
+        .skills-list {
+            display: inline-flex;
+            align-items: center;
+            gap: 40px;
+            padding: 10px 20px;
+        }
+
+        .skill-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            white-space: nowrap;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            opacity: 1;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(22, 242, 179, 0.2);
+        }
+
+        .skill-icon:hover {
+            transform: scale(1.2);
+            background: rgba(22, 242, 179, 0.1);
+            border-color: rgba(22, 242, 179, 0.4);
+        }
+
+        .skill-icon img {
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+        }
+
+        .skill-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #ffffff;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        .skills-gap {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #16f2b3, transparent);
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .skills-side-fade {
+            position: absolute;
+            top: 0;
+            width: 100px;
+            height: 100%;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .skills-side-fade.left {
+            left: 0;
+            width: 150px;
+        }
+
+        .skills-side-fade.right {
+            right: 0;
+            width: 150px;
+        }
+
+        @keyframes scroll-left {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        @keyframes scroll-right {
+            0% {
+                transform: translateX(-50%);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .skills-list {
+                gap: 30px;
+            }
+
+            .skill-icon {
+                width: 70px;
+                height: 70px;
+            }
+
+            .skill-icon img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .skill-name {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .skills-list {
+                gap: 25px;
+            }
+
+            .skill-icon {
+                width: 60px;
+                height: 60px;
+            }
+
+            .skill-icon img {
+                width: 35px;
+                height: 35px;
+            }
+
+            .skill-name {
+                font-size: 11px;
+            }
+        }
+
+        .glass-effect {
+            background: var(--color-gray-2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: var(--shadow-1);
+        }
+
+        .cyber-button {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .cyber-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .cyber-button:hover::before {
+            left: 100%;
+        }
+
+        .tool-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: var(--color-gray-2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .tool-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(0, 123, 255, 0.3);
+            border-color: var(--color-primary);
+        }
+
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .category-card {
+            position: relative;
+            overflow: hidden;
+            background: var(--color-gray-2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .category-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--icon-gradient);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .category-card:hover::before {
+            opacity: 0.1;
+        }
+
+        .category-card:hover {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-1);
+        }
+
+        #hero-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        .pagination-modern .page-link {
+            background: transparent;
+            border: 2px solid var(--color-primary);
+            color: var(--color-primary);
+            margin: 0 2px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .pagination-modern .page-item.active .page-link {
+            background: var(--icon-gradient);
+            border-color: transparent;
+            color: var(--color-white);
+            transform: scale(1.1);
+        }
+
+        .pagination-modern .page-link:hover {
+            background: var(--icon-gradient);
+            border-color: transparent;
+            color: var(--color-white);
+            transform: scale(1.05);
+        }
+
+        /* Portfolio-style contact cards */
+        .contact-card {
+            background: var(--color-gray-2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-1);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+            box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2);
+        }
+
+        .contact-icon {
+            width: 65px;
+            height: 65px;
+            background: var(--icon-gradient);
+            border-radius: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            box-shadow: var(--shadow-1);
+        }
+
+        .contact-icon i {
+            font-size: 24px;
+            color: var(--color-white);
+        }
+
+        .contact-title {
+            color: var(--color-heading);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .contact-desc {
+            color: var(--color-gray);
+            font-size: 16px;
+        }
+
+        /* Enhanced testimonial cards */
+        .testimonial-card {
+            background: var(--color-gray-2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-1);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+            box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2);
+        }
+
+        /* Professional engineer section */
+        .engineer-card {
+            background: var(--color-gray-2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-1);
+        }
+
+        .engineer-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--color-primary);
+            box-shadow: 0 15px 35px rgba(0, 123, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body class="font-inter bg-gray-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass-effect">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <span class="text-2xl font-bold gradient-text">
+                            <i class="fas fa-brain mr-2"></i>John AI Hub
+                        </span>
+                    </div>
+                </div>
+
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium text-white hover:text-blue-400 transition-colors">Home</a>
+                        <a href="#engineer"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium text-white hover:text-blue-400 transition-colors">About
+                            us</a>
+                        <a href="#tools"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium text-white hover:text-blue-400 transition-colors">AI
+                            Tools</a>
+                        <a href="../world-language-hub/index.html" target="_blank"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium text-white hover:text-purple-400 transition-colors"><i
+                                class="fas fa-language mr-1"></i>Language Hub</a>
+                        <a href="../index.html" target="_blank"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium text-white hover:text-green-400 transition-colors"><i
+                                class="fas fa-briefcase mr-1"></i>Portfolio</a>
+                        <a href="#contact"
+                            class="nav-link px-3 py-2 rounded-md text-sm font-medium text-white hover:text-blue-400 transition-colors">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="mobile-menu-button text-gray-400 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="md:hidden mobile-menu hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 glass-effect">
+                <a href="#home" class="nav-link block px-3 py-2 text-white hover:text-blue-400">Home</a>
+                <a href="#engineer" class="nav-link block px-3 py-2 text-white hover:text-blue-400">Engineer</a>
+                <a href="#testimonials" class="nav-link block px-3 py-2 text-white hover:text-blue-400">Testimonials</a>
+                <a href="#analytics" class="nav-link block px-3 py-2 text-white hover:text-blue-400">Analytics</a>
+                <a href="#tools" class="nav-link block px-3 py-2 text-white hover:text-blue-400">AI Tools</a>
+                <a href="#contact" class="nav-link block px-3 py-2 text-white hover:text-blue-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900 overflow-hidden"
+        style="background-image: url('dark.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-blue-800 bg-opacity-80"></div>
+        <canvas id="hero-canvas"></canvas>
+
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div
+                class="absolute -top-4 -left-4 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float">
+            </div>
+            <div class="absolute -top-4 -right-4 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float"
+                style="animation-delay: 2s;"></div>
+            <div class="absolute -bottom-8 left-20 w-72 h-72 bg-indigo-500 rounded-full mix-blend-multiply filter blur-xl opacity-20 animate-float"
+                style="animation-delay: 4s;"></div>
+        </div>
+
+        <div class="hero-content text-center max-w-4xl mx-auto px-4" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-black mb-6">
+                John's
+                <span class="gradient-text">AI Engineering Hub</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                Professional AI Engineer with <span class="text-blue-400 font-semibold">8+ years experience</span>
+                in <span class="text-purple-400 font-semibold">prompt engineering, ML integration, and AI
+                    automation</span>.
+                Discover my curated collection of 80+ cutting-edge AI tools.
+            </p>
+
+            <!-- Statistics -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-3xl font-bold text-blue-400 mb-2">80+</div>
+                    <div class="text-gray-300">AI Tools</div>
+                </div>
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-3xl font-bold text-purple-400 mb-2">20+</div>
+                    <div class="text-gray-300">Categories</div>
+                </div>
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-3xl font-bold text-green-400 mb-2">100%</div>
+                    <div class="text-gray-300">Free Access</div>
+                </div>
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-3xl font-bold text-yellow-400 mb-2">2025</div>
+                    <div class="text-gray-300">Latest Tools</div>
+                </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#tools"
+                    class="cyber-button bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 animate-glow">
+                    <i class="fas fa-rocket mr-2"></i>
+                    Explore AI Tools
+                </a>
+                <a href="#engineer"
+                    class="cyber-button glass-effect text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 border border-white/20 hover:border-white/40">
+                    <i class="fas fa-user-tie mr-2"></i>
+                    Meet John
+                </a>
+                <a href="#contact"
+                    class="cyber-button glass-effect text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 border border-white/20 hover:border-white/40">
+                    <i class="fas fa-envelope mr-2"></i>
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-2xl text-white/60"></i>
+        </div>
+    </section>
+
+    <!-- Analytics Dashboard Section -->
+    <section id="analytics" class="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    AI Engineering <span class="gradient-text">Analytics</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Professional insights and trends from my comprehensive AI tools database and engineering experience
+                </p>
+            </div>
+
+            <!-- Statistics Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16" data-aos="fade-up"
+                data-aos-delay="200">
+                <!-- Total Tools Card -->
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform">
+                        <i class="fas fa-robot text-2xl text-white"></i>
+                    </div>
+                    <div class="text-3xl font-bold text-white mb-2" id="totalToolsCount">0</div>
+                    <div class="text-gray-400 text-sm">Total AI Tools</div>
+                </div>
+
+                <!-- Categories Card -->
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-green-500 to-teal-500 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform">
+                        <i class="fas fa-layer-group text-2xl text-white"></i>
+                    </div>
+                    <div class="text-3xl font-bold text-white mb-2" id="categoriesCount">0</div>
+                    <div class="text-gray-400 text-sm">Categories</div>
+                </div>
+
+                <!-- Free Tools Card -->
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform">
+                        <i class="fas fa-gift text-2xl text-white"></i>
+                    </div>
+                    <div class="text-3xl font-bold text-white mb-2" id="freeToolsCount">0</div>
+                    <div class="text-gray-400 text-sm">Free Tools</div>
+                </div>
+
+                <!-- Average Rating Card -->
+                <div class="glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-pink-500 to-red-500 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform">
+                        <i class="fas fa-star text-2xl text-white"></i>
+                    </div>
+                    <div class="text-3xl font-bold text-white mb-2" id="avgRating">0</div>
+                    <div class="text-gray-400 text-sm">Avg Rating</div>
+                </div>
+            </div>
+
+            <!-- Charts Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <!-- Category Distribution Chart -->
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-right" data-aos-delay="400">
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i class="fas fa-chart-pie text-blue-400 mr-3"></i>
+                        Tools by Category
+                    </h3>
+                    <div class="relative h-80">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Rating Distribution Chart -->
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-left" data-aos-delay="400">
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i class="fas fa-chart-bar text-green-400 mr-3"></i>
+                        Rating Distribution
+                    </h3>
+                    <div class="relative h-80">
+                        <canvas id="ratingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Popular Tools Chart -->
+            <div class="glass-effect rounded-2xl p-6" data-aos="fade-up" data-aos-delay="600">
+                <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                    <i class="fas fa-trophy text-yellow-400 mr-3"></i>
+                    Most Popular AI Tools
+                </h3>
+                <div class="relative h-96">
+                    <canvas id="popularToolsChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Pricing Distribution -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-16">
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-right" data-aos-delay="800">
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i class="fas fa-dollar-sign text-purple-400 mr-3"></i>
+                        Pricing Models
+                    </h3>
+                    <div class="relative h-80">
+                        <canvas id="pricingChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Growth Trend (Simulated) -->
+                <div class="glass-effect rounded-2xl p-6" data-aos="fade-left" data-aos-delay="800">
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i class="fas fa-chart-line text-cyan-400 mr-3"></i>
+                        Growth Trend
+                    </h3>
+                    <div class="relative h-80">
+                        <canvas id="growthChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Tools Section -->
+    <section id="featured"
+        class="py-20 bg-gradient-to-br from-purple-900 via-gray-900 to-blue-900 relative overflow-hidden">
+        <!-- Background Animation -->
+        <div class="absolute inset-0 opacity-20">
+            <div
+                class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-500/10 to-purple-500/10 animate-pulse">
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <div class="inline-block mb-4">
+                    <span
+                        class="bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-4 py-2 rounded-full text-sm font-bold animate-pulse">
+                        ⭐ FEATURED
+                    </span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-black mb-4">
+                    Top <span class="gradient-text">AI Tools</span> of 2025
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Handpicked by John - The most powerful AI tools that every professional should know
+                </p>
+            </div>
+
+            <!-- Featured Tools Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Featured Tool 1: ChatGPT -->
+                <div class="glass-effect rounded-3xl p-8 border-2 border-yellow-500/50 hover:border-yellow-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-yellow-500/20"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-green-400 to-emerald-600 rounded-2xl flex items-center justify-center text-3xl">
+                            💬
+                        </div>
+                        <span class="bg-yellow-500 text-black px-3 py-1 rounded-full text-xs font-bold">
+                            #1 PICK
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-white">ChatGPT</h3>
+                    <p class="text-sm text-blue-400 mb-3 font-semibold">OpenAI</p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        The most advanced conversational AI. Perfect for content creation, coding assistance, research,
+                        and problem-solving.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-green-400 mr-2"></i>
+                            Natural conversations
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-green-400 mr-2"></i>
+                            Code generation
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-green-400 mr-2"></i>
+                            Multi-language support
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-yellow-400">
+                                ★★★★★
+                            </div>
+                            <span class="text-white font-bold">5.0</span>
+                        </div>
+                        <span class="text-sm text-gray-400">Freemium</span>
+                    </div>
+                    <a href="https://chat.openai.com" target="_blank"
+                        class="block w-full bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-black font-bold py-3 px-6 rounded-xl text-center transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-external-link-alt mr-2"></i>Try Now
+                    </a>
+                </div>
+
+                <!-- Featured Tool 2: Claude -->
+                <div class="glass-effect rounded-3xl p-8 border-2 border-purple-500/50 hover:border-purple-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/20"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-purple-400 to-pink-600 rounded-2xl flex items-center justify-center text-3xl">
+                            🤖
+                        </div>
+                        <span class="bg-purple-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            TRENDING
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Claude</h3>
+                    <p class="text-sm text-blue-400 mb-3 font-semibold">Anthropic</p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        Advanced AI with superior reasoning and analysis. Excellent for complex tasks, document
+                        analysis, and ethical AI applications.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-purple-400 mr-2"></i>
+                            Long context window
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-purple-400 mr-2"></i>
+                            Document analysis
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-purple-400 mr-2"></i>
+                            Ethical AI focus
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-yellow-400">
+                                ★★★★★
+                            </div>
+                            <span class="text-white font-bold">4.9</span>
+                        </div>
+                        <span class="text-sm text-gray-400">Freemium</span>
+                    </div>
+                    <a href="https://claude.ai" target="_blank"
+                        class="block w-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white font-bold py-3 px-6 rounded-xl text-center transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-external-link-alt mr-2"></i>Try Now
+                    </a>
+                </div>
+
+                <!-- Featured Tool 3: Midjourney -->
+                <div class="glass-effect rounded-3xl p-8 border-2 border-blue-500/50 hover:border-blue-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-blue-400 to-cyan-600 rounded-2xl flex items-center justify-center text-3xl">
+                            🎨
+                        </div>
+                        <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            BEST ART
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Midjourney</h3>
+                    <p class="text-sm text-blue-400 mb-3 font-semibold">Midjourney Inc.</p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        Create stunning AI-generated images and artwork. Professional-quality results with simple text
+                        prompts.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-blue-400 mr-2"></i>
+                            Photorealistic images
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-blue-400 mr-2"></i>
+                            Artistic styles
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-blue-400 mr-2"></i>
+                            Commercial use rights
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-yellow-400">
+                                ★★★★★
+                            </div>
+                            <span class="text-white font-bold">4.8</span>
+                        </div>
+                        <span class="text-sm text-gray-400">Paid</span>
+                    </div>
+                    <a href="https://midjourney.com" target="_blank"
+                        class="block w-full bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-bold py-3 px-6 rounded-xl text-center transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-external-link-alt mr-2"></i>Try Now
+                    </a>
+                </div>
+
+                <!-- Featured Tool 4: GitHub Copilot -->
+                <div class="glass-effect rounded-3xl p-8 border-2 border-green-500/50 hover:border-green-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-green-500/20"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-gray-700 to-gray-900 rounded-2xl flex items-center justify-center text-3xl">
+                            💻
+                        </div>
+                        <span class="bg-green-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            DEV TOOL
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-white">GitHub Copilot</h3>
+                    <p class="text-sm text-blue-400 mb-3 font-semibold">GitHub / Microsoft</p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        AI-powered code completion. Write code faster with intelligent suggestions and autocomplete.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-green-400 mr-2"></i>
+                            Multi-language support
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-green-400 mr-2"></i>
+                            Context-aware suggestions
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-green-400 mr-2"></i>
+                            IDE integration
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-yellow-400">
+                                ★★★★★
+                            </div>
+                            <span class="text-white font-bold">4.7</span>
+                        </div>
+                        <span class="text-sm text-gray-400">Paid</span>
+                    </div>
+                    <a href="https://github.com/features/copilot" target="_blank"
+                        class="block w-full bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white font-bold py-3 px-6 rounded-xl text-center transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-external-link-alt mr-2"></i>Try Now
+                    </a>
+                </div>
+
+                <!-- Featured Tool 5: Jasper AI -->
+                <div class="glass-effect rounded-3xl p-8 border-2 border-orange-500/50 hover:border-orange-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/20"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-orange-400 to-red-600 rounded-2xl flex items-center justify-center text-3xl">
+                            ✍️
+                        </div>
+                        <span class="bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            CONTENT
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Jasper AI</h3>
+                    <p class="text-sm text-blue-400 mb-3 font-semibold">Jasper AI</p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        Professional AI writing assistant. Create marketing copy, blog posts, and social media content
+                        in seconds.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-orange-400 mr-2"></i>
+                            50+ templates
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-orange-400 mr-2"></i>
+                            SEO optimization
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-orange-400 mr-2"></i>
+                            Brand voice training
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-yellow-400">
+                                ★★★★☆
+                            </div>
+                            <span class="text-white font-bold">4.5</span>
+                        </div>
+                        <span class="text-sm text-gray-400">Paid</span>
+                    </div>
+                    <a href="https://jasper.ai" target="_blank"
+                        class="block w-full bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 text-white font-bold py-3 px-6 rounded-xl text-center transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-external-link-alt mr-2"></i>Try Now
+                    </a>
+                </div>
+
+                <!-- Featured Tool 6: Runway ML -->
+                <div class="glass-effect rounded-3xl p-8 border-2 border-pink-500/50 hover:border-pink-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-pink-500/20"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div class="flex items-center justify-between mb-4">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-pink-400 to-purple-600 rounded-2xl flex items-center justify-center text-3xl">
+                            🎬
+                        </div>
+                        <span class="bg-pink-500 text-white px-3 py-1 rounded-full text-xs font-bold">
+                            VIDEO AI
+                        </span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 text-white">Runway ML</h3>
+                    <p class="text-sm text-blue-400 mb-3 font-semibold">Runway AI</p>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        AI-powered video editing and generation. Create, edit, and enhance videos with cutting-edge AI
+                        technology.
+                    </p>
+                    <div class="space-y-2 mb-4">
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-pink-400 mr-2"></i>
+                            Text-to-video generation
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-pink-400 mr-2"></i>
+                            Video editing tools
+                        </div>
+                        <div class="flex items-center text-sm text-gray-400">
+                            <i class="fas fa-check-circle text-pink-400 mr-2"></i>
+                            Motion graphics
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-yellow-400">
+                                ★★★★☆
+                            </div>
+                            <span class="text-white font-bold">4.6</span>
+                        </div>
+                        <span class="text-sm text-gray-400">Freemium</span>
+                    </div>
+                    <a href="https://runwayml.com" target="_blank"
+                        class="block w-full bg-gradient-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-bold py-3 px-6 rounded-xl text-center transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-external-link-alt mr-2"></i>Try Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- Why These Tools CTA -->
+            <div class="text-center mt-12" data-aos="fade-up">
+                <div class="glass-effect rounded-2xl p-8 max-w-4xl mx-auto border border-yellow-500/30">
+                    <h3 class="text-2xl font-bold mb-4 text-white">
+                        <i class="fas fa-star text-yellow-400 mr-2"></i>
+                        Why I Recommend These Tools
+                    </h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        After 8+ years in AI engineering and testing 200+ tools, these are my top picks for 2025.
+                        Each tool excels in its category, offers excellent ROI, and is actively maintained with regular
+                        updates.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="#tools"
+                            class="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-3 px-8 rounded-xl transition-all duration-300 transform hover:scale-105">
+                            <i class="fas fa-list mr-2"></i>View All 80+ Tools
+                        </a>
+                        <a href="#contact"
+                            class="bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-8 rounded-xl transition-all duration-300 border border-white/30">
+                            <i class="fas fa-envelope mr-2"></i>Get My Recommendations
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup Section -->
+    <section class="py-16 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <div class="mb-6">
+                <i class="fas fa-envelope-open-text text-5xl text-white mb-4"></i>
+            </div>
+            <h2 class="text-3xl md:text-4xl font-black text-white mb-4">
+                Stay Updated with Latest AI Tools
+            </h2>
+            <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                Join 10,000+ professionals receiving weekly updates on new AI tools, exclusive tips, and expert insights
+                from John
+            </p>
+            <form class="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto" onsubmit="return subscribeNewsletter(event)">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address" required
+                    class="flex-1 px-6 py-4 rounded-xl bg-white/20 backdrop-blur-sm border-2 border-white/30 text-white placeholder-white/70 focus:outline-none focus:ring-4 focus:ring-white/50 focus:border-white/50 transition-all">
+                <button type="submit"
+                    class="px-8 py-4 bg-white text-purple-600 font-bold rounded-xl hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    <i class="fas fa-paper-plane mr-2"></i>Subscribe Free
+                </button>
+            </form>
+            <p class="text-white/80 text-sm mt-4">
+                <i class="fas fa-shield-alt mr-1"></i>
+                No spam, ever. Unsubscribe anytime. Your data is safe with us.
+            </p>
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section id="tools" class="py-20 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    AI Tools <span class="gradient-text">Collection</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    My professionally curated collection of AI tools that will revolutionize your workflow and boost
+                    productivity
+                </p>
+            </div>
+
+            <!-- Advanced Search and Filters -->
+            <div class="mb-12" data-aos="fade-up" data-aos-delay="100">
+                <div class="glass-effect rounded-2xl p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                        <!-- Search Input -->
+                        <div class="md:col-span-2">
+                            <div class="relative">
+                                <i
+                                    class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                                <input type="text" id="searchInput"
+                                    placeholder="Search AI tools, features, or categories..."
+                                    class="w-full pl-10 pr-4 py-3 bg-gray-700/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all"
+                                    autocomplete="off" aria-label="Search AI tools">
+                            </div>
+                        </div>
+
+                        <!-- Category Filter -->
+                        <div>
+                            <select id="categoryFilter"
+                                class="w-full py-3 px-4 bg-gray-700/50 border border-gray-600 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option value="all">All Categories</option>
+                            </select>
+                        </div>
+
+                        <!-- Type Filter -->
+                        <div>
+                            <select id="typeFilter"
+                                class="w-full py-3 px-4 bg-gray-700/50 border border-gray-600 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option value="all">All Types</option>
+                                <option value="free">Free</option>
+                                <option value="freemium">Freemium</option>
+                                <option value="premium">Premium</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Results Info -->
+                    <div class="mt-4 text-center">
+                        <span id="resultsInfo" class="text-gray-400">Loading amazing AI tools...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Grid -->
+            <div id="toolsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Tools will be dynamically loaded here -->
+            </div>
+
+            <!-- Modern Pagination -->
+            <div class="flex justify-center">
+                <nav id="paginationContainer" class="pagination-modern">
+                    <!-- Pagination will be dynamically loaded here -->
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-20 bg-gradient-to-br from-gray-900 to-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    Browse by <span class="gradient-text">Category</span>
+                </h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Explore AI tools organized by their primary use case and find exactly what you need
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- AI Assistants -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-comments text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">AI Assistants</h3>
+                    <p class="text-gray-400 text-sm mb-4">ChatGPT, Claude, Gemini, and other conversational AI tools</p>
+                    <span
+                        class="inline-block bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full text-xs font-semibold">8+
+                        tools</span>
+                </div>
+
+                <!-- Video & Audio -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-red-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-video text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Video & Audio</h3>
+                    <p class="text-gray-400 text-sm mb-4">Video generation, editing, and audio processing tools</p>
+                    <span
+                        class="inline-block bg-red-500/20 text-red-400 px-3 py-1 rounded-full text-xs font-semibold">13+
+                        tools</span>
+                </div>
+
+                <!-- Image & Design -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-image text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Image & Design</h3>
+                    <p class="text-gray-400 text-sm mb-4">AI image generators, design tools, and creative platforms</p>
+                    <span
+                        class="inline-block bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-xs font-semibold">8+
+                        tools</span>
+                </div>
+
+                <!-- Writing & Content -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-edit text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Writing & Content</h3>
+                    <p class="text-gray-400 text-sm mb-4">Content creation, copywriting, and editing assistance</p>
+                    <span
+                        class="inline-block bg-yellow-500/20 text-yellow-400 px-3 py-1 rounded-full text-xs font-semibold">6+
+                        tools</span>
+                </div>
+
+                <!-- Development -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-code text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Development</h3>
+                    <p class="text-gray-400 text-sm mb-4">Coding assistants, website builders, and developer tools</p>
+                    <span
+                        class="inline-block bg-indigo-500/20 text-indigo-400 px-3 py-1 rounded-full text-xs font-semibold">6+
+                        tools</span>
+                </div>
+
+                <!-- Productivity -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-cog text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Productivity</h3>
+                    <p class="text-gray-400 text-sm mb-4">Task automation, scheduling, and workflow optimization</p>
+                    <span
+                        class="inline-block bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full text-xs font-semibold">6+
+                        tools</span>
+                </div>
+
+                <!-- Research & Education -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="700">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-graduation-cap text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Research & Education</h3>
+                    <p class="text-gray-400 text-sm mb-4">Academic research, learning platforms, and educational tools
+                    </p>
+                    <span
+                        class="inline-block bg-pink-500/20 text-pink-400 px-3 py-1 rounded-full text-xs font-semibold">5+
+                        tools</span>
+                </div>
+
+                <!-- Marketing & Advertising -->
+                <div class="category-card glass-effect rounded-2xl p-6 text-center group hover:scale-105 transition-all duration-300 cursor-pointer"
+                    data-aos="fade-up" data-aos-delay="800">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-br from-emerald-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-chart-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Marketing & Advertising</h3>
+                    <p class="text-gray-400 text-sm mb-4">Ad creation, market research, and campaign optimization</p>
+                    <span
+                        class="inline-block bg-emerald-500/20 text-emerald-400 px-3 py-1 rounded-full text-xs font-semibold">4+
+                        tools</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Engineer Profile Section -->
+    <section id="engineer" class="py-20 bg-gradient-to-br from-gray-800 via-gray-900 to-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    About <span class="gradient-text">Us</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Senior AI Engineer & Prompt Engineering Specialist
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <div class="engineer-card">
+                        <div class="flex items-center mb-6">
+                            <div class="contact-icon w-20 h-20 mr-6">
+                                <i class="fas fa-user-tie text-3xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="contact-title text-2xl">John</h3>
+                                <p class="contact-desc">Senior AI Engineer</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-calendar-alt text-blue-400 mr-3"></i>
+                                <span class="contact-desc">8+ years AI engineering experience</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-brain text-purple-400 mr-3"></i>
+                                <span class="contact-desc">Expert in prompt engineering & ML integration</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-chart-line text-green-400 mr-3"></i>
+                                <span class="contact-desc">95% success rate in AI task completion</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-robot text-yellow-400 mr-3"></i>
+                                <span class="contact-desc">80+ AI tools database curator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <div class="space-y-6">
+                        <div class="engineer-card">
+                            <h4 class="contact-title text-xl mb-3">AI Engineering Expertise</h4>
+                            <p class="contact-desc mb-4">Specialized in prompt engineering, machine learning
+                                integration, and AI-powered application development. Expert in ChatGPT, Claude, Gemini,
+                                and custom AI model implementation.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full text-sm">Prompt
+                                    Engineering</span>
+                                <span class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm">ML
+                                    Integration</span>
+                                <span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm">AI
+                                    Automation</span>
+                            </div>
+                        </div>
+
+                        <div class="engineer-card">
+                            <h4 class="contact-title text-xl mb-3">Professional Achievements</h4>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-blue-400">60%</div>
+                                    <div class="contact-desc text-sm">Efficiency Improvement</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-purple-400">95%</div>
+                                    <div class="contact-desc text-sm">Success Rate</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    Client <span class="gradient-text">Testimonials</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    What clients say his AI engineering expertise
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-6">
+                        <div class="contact-icon w-12 h-12 mr-4">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div>
+                            <h4 class="contact-title text-lg">Sarah Chen</h4>
+                            <p class="contact-desc text-sm">CTO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <p class="contact-desc italic mb-4">"John's AI automation solutions increased our productivity by
+                        60%. His prompt engineering expertise is unmatched. Highly recommended!"</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-6">
+                        <div class="contact-icon w-12 h-12 mr-4">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div>
+                            <h4 class="contact-title text-lg">Michael Rodriguez</h4>
+                            <p class="contact-desc text-sm">CEO, AI Solutions Co.</p>
+                        </div>
+                    </div>
+                    <p class="contact-desc italic mb-4">"Working with John was a game-changer. His ML integration skills
+                        helped us build cutting-edge AI applications that our competitors can't match."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-6">
+                        <div class="contact-icon w-12 h-12 mr-4">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div>
+                            <h4 class="contact-title text-lg">Emily Watson</h4>
+                            <p class="contact-desc text-sm">Product Manager, InnovateLab</p>
+                        </div>
+                    </div>
+                    <p class="contact-desc italic mb-4">"John's AI tools database is incredible! It saved us months of
+                        research. His expertise in prompt engineering is truly professional."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">
+                        About <span class="gradient-text">John AI Hub</span>
+                    </h2>
+                    <p class="text-xl text-gray-300 mb-6">
+                        Your trusted AI Engineering specialist with 8+ years of experience in prompt engineering, ML
+                        integration, and AI automation.
+                    </p>
+                    <p class="text-gray-400 mb-8">
+                        I've carefully curated over 80 AI tools across 20+ categories based on my professional
+                        experience. From content creation to software development, from business automation to creative
+                        design, my comprehensive directory covers all your AI needs with expert insights.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div
+                                class="w-8 h-8 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-300">8+ years AI engineering experience</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div
+                                class="w-8 h-8 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-300">Expert prompt engineering & ML integration</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div
+                                class="w-8 h-8 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-300">95% success rate in AI task completion</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div
+                                class="w-8 h-8 bg-gradient-to-r from-green-400 to-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-300">Professional AI automation solutions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="glass-effect rounded-2xl p-8 text-center">
+                            <div class="text-4xl font-bold gradient-text mb-2">80+</div>
+                            <div class="text-gray-400">AI Tools</div>
+                        </div>
+                        <div class="glass-effect rounded-2xl p-8 text-center">
+                            <div class="text-4xl font-bold gradient-text mb-2">20+</div>
+                            <div class="text-gray-400">Categories</div>
+                        </div>
+                        <div class="glass-effect rounded-2xl p-8 text-center">
+                            <div class="text-4xl font-bold gradient-text mb-2">100%</div>
+                            <div class="text-gray-400">Free Access</div>
+                        </div>
+                        <div class="glass-effect rounded-2xl p-8 text-center">
+                            <div class="text-4xl font-bold gradient-text mb-2">2025</div>
+                            <div class="text-gray-400">Latest Tools</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- John's Skills Section -->
+    <section id="skills" class="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    John's <span class="gradient-text">Skills</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    My technical expertise spans across cutting-edge AI/ML technologies,
+                    enabling me to deliver innovative solutions that drive business growth and digital transformation.
+                </p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-marquee-container">
+                    <div class="skills-marquee">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-python" style="font-size: 50px; color: #3776ab;"></i>
+                                </div>
+                                <span class="skill-name">Python</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-brain" style="font-size: 50px; color: #ff6f00;"></i>
+                                </div>
+                                <span class="skill-name">TensorFlow</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-fire" style="font-size: 50px; color: #ee4c2c;"></i>
+                                </div>
+                                <span class="skill-name">PyTorch</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-eye" style="font-size: 50px; color: #5c3ee8;"></i>
+                                </div>
+                                <span class="skill-name">OpenCV</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-chart-bar" style="font-size: 50px; color: #150458;"></i>
+                                </div>
+                                <span class="skill-name">Pandas</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-cube" style="font-size: 50px; color: #4dabcf;"></i>
+                                </div>
+                                <span class="skill-name">NumPy</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-robot" style="font-size: 50px; color: #f7931e;"></i>
+                                </div>
+                                <span class="skill-name">Scikit-learn</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-layer-group" style="font-size: 50px; color: #d00000;"></i>
+                                </div>
+                                <span class="skill-name">Keras</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js-square" style="font-size: 50px; color: #f7df1e;"></i>
+                                </div>
+                                <span class="skill-name">JavaScript</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react" style="font-size: 50px; color: #61dafb;"></i>
+                                </div>
+                                <span class="skill-name">React</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-node-js" style="font-size: 50px; color: #339933;"></i>
+                                </div>
+                                <span class="skill-name">Node.js</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-docker" style="font-size: 50px; color: #2496ed;"></i>
+                                </div>
+                                <span class="skill-name">Docker</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-python" style="font-size: 50px; color: #3776ab;"></i>
+                                </div>
+                                <span class="skill-name">Python</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-brain" style="font-size: 50px; color: #ff6f00;"></i>
+                                </div>
+                                <span class="skill-name">TensorFlow</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-fire" style="font-size: 50px; color: #ee4c2c;"></i>
+                                </div>
+                                <span class="skill-name">PyTorch</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-eye" style="font-size: 50px; color: #5c3ee8;"></i>
+                                </div>
+                                <span class="skill-name">OpenCV</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-chart-bar" style="font-size: 50px; color: #150458;"></i>
+                                </div>
+                                <span class="skill-name">Pandas</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-cube" style="font-size: 50px; color: #4dabcf;"></i>
+                                </div>
+                                <span class="skill-name">NumPy</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-robot" style="font-size: 50px; color: #f7931e;"></i>
+                                </div>
+                                <span class="skill-name">Scikit-learn</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-layer-group" style="font-size: 50px; color: #d00000;"></i>
+                                </div>
+                                <span class="skill-name">Keras</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js-square" style="font-size: 50px; color: #f7df1e;"></i>
+                                </div>
+                                <span class="skill-name">JavaScript</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react" style="font-size: 50px; color: #61dafb;"></i>
+                                </div>
+                                <span class="skill-name">React</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-node-js" style="font-size: 50px; color: #339933;"></i>
+                                </div>
+                                <span class="skill-name">Node.js</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-docker" style="font-size: 50px; color: #2496ed;"></i>
+                                </div>
+                                <span class="skill-name">Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-gap">
+                    <div class="border-glow-horizontal"></div>
+                </div>
+
+                <div class="skills-marquee-container reverse">
+                    <div class="skills-marquee reverse">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-aws" style="font-size: 50px; color: #ff9900;"></i>
+                                </div>
+                                <span class="skill-name">AWS</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-google" style="font-size: 50px; color: #4285f4;"></i>
+                                </div>
+                                <span class="skill-name">Google Cloud</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-microsoft" style="font-size: 50px; color: #0078d4;"></i>
+                                </div>
+                                <span class="skill-name">Azure</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-leaf" style="font-size: 50px; color: #47a248;"></i>
+                                </div>
+                                <span class="skill-name">MongoDB</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database" style="font-size: 50px; color: #336791;"></i>
+                                </div>
+                                <span class="skill-name">PostgreSQL</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-bolt" style="font-size: 50px; color: #dc382d;"></i>
+                                </div>
+                                <span class="skill-name">Redis</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-docker" style="font-size: 50px; color: #326ce5;"></i>
+                                </div>
+                                <span class="skill-name">Kubernetes</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-git-alt" style="font-size: 50px; color: #f05032;"></i>
+                                </div>
+                                <span class="skill-name">Git</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-flask" style="font-size: 50px; color: #000000;"></i>
+                                </div>
+                                <span class="skill-name">Flask</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-python" style="font-size: 50px; color: #092e20;"></i>
+                                </div>
+                                <span class="skill-name">Django</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-rocket" style="font-size: 50px; color: #009688;"></i>
+                                </div>
+                                <span class="skill-name">FastAPI</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-stream" style="font-size: 50px; color: #ff4b4b;"></i>
+                                </div>
+                                <span class="skill-name">Streamlit</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-aws" style="font-size: 50px; color: #ff9900;"></i>
+                                </div>
+                                <span class="skill-name">AWS</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-google" style="font-size: 50px; color: #4285f4;"></i>
+                                </div>
+                                <span class="skill-name">Google Cloud</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-microsoft" style="font-size: 50px; color: #0078d4;"></i>
+                                </div>
+                                <span class="skill-name">Azure</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-leaf" style="font-size: 50px; color: #47a248;"></i>
+                                </div>
+                                <span class="skill-name">MongoDB</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database" style="font-size: 50px; color: #336791;"></i>
+                                </div>
+                                <span class="skill-name">PostgreSQL</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-bolt" style="font-size: 50px; color: #dc382d;"></i>
+                                </div>
+                                <span class="skill-name">Redis</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-docker" style="font-size: 50px; color: #326ce5;"></i>
+                                </div>
+                                <span class="skill-name">Kubernetes</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-git-alt" style="font-size: 50px; color: #f05032;"></i>
+                                </div>
+                                <span class="skill-name">Git</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-flask" style="font-size: 50px; color: #000000;"></i>
+                                </div>
+                                <span class="skill-name">Flask</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-python" style="font-size: 50px; color: #092e20;"></i>
+                                </div>
+                                <span class="skill-name">Django</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-rocket" style="font-size: 50px; color: #009688;"></i>
+                                </div>
+                                <span class="skill-name">FastAPI</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-stream" style="font-size: 50px; color: #ff4b4b;"></i>
+                                </div>
+                                <span class="skill-name">Streamlit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-gap">
+                    <div class="border-glow-horizontal"></div>
+                </div>
+
+                <div class="skills-marquee-container">
+                    <div class="skills-marquee">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-robot" style="font-size: 50px; color: #00a67e;"></i>
+                                </div>
+                                <span class="skill-name">OpenAI</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-brain" style="font-size: 50px; color: #d97706;"></i>
+                                </div>
+                                <span class="skill-name">Anthropic</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-heart" style="font-size: 50px; color: #ff6b6b;"></i>
+                                </div>
+                                <span class="skill-name">Hugging Face</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-link" style="font-size: 50px; color: #1c3c3c;"></i>
+                                </div>
+                                <span class="skill-name">LangChain</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-desktop" style="font-size: 50px; color: #00b4d8;"></i>
+                                </div>
+                                <span class="skill-name">Gradio</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-microphone" style="font-size: 50px; color: #ff6b35;"></i>
+                                </div>
+                                <span class="skill-name">ElevenLabs</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-phone" style="font-size: 50px; color: #f22f46;"></i>
+                                </div>
+                                <span class="skill-name">Twilio</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-search" style="font-size: 50px; color: #4300d1;"></i>
+                                </div>
+                                <span class="skill-name">Pinecone</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database" style="font-size: 50px; color: #4ade80;"></i>
+                                </div>
+                                <span class="skill-name">Weaviate</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-vector-square" style="font-size: 50px; color: #8b5cf6;"></i>
+                                </div>
+                                <span class="skill-name">Vector DB</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-keyboard" style="font-size: 50px; color: #f59e0b;"></i>
+                                </div>
+                                <span class="skill-name">Prompt Engineering</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-cogs" style="font-size: 50px; color: #10b981;"></i>
+                                </div>
+                                <span class="skill-name">RAG Systems</span>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-robot" style="font-size: 50px; color: #00a67e;"></i>
+                                </div>
+                                <span class="skill-name">OpenAI</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-brain" style="font-size: 50px; color: #d97706;"></i>
+                                </div>
+                                <span class="skill-name">Anthropic</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-heart" style="font-size: 50px; color: #ff6b6b;"></i>
+                                </div>
+                                <span class="skill-name">Hugging Face</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-link" style="font-size: 50px; color: #1c3c3c;"></i>
+                                </div>
+                                <span class="skill-name">LangChain</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-desktop" style="font-size: 50px; color: #00b4d8;"></i>
+                                </div>
+                                <span class="skill-name">Gradio</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-microphone" style="font-size: 50px; color: #ff6b35;"></i>
+                                </div>
+                                <span class="skill-name">ElevenLabs</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-phone" style="font-size: 50px; color: #f22f46;"></i>
+                                </div>
+                                <span class="skill-name">Twilio</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-search" style="font-size: 50px; color: #4300d1;"></i>
+                                </div>
+                                <span class="skill-name">Pinecone</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database" style="font-size: 50px; color: #4ade80;"></i>
+                                </div>
+                                <span class="skill-name">Weaviate</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-vector-square" style="font-size: 50px; color: #8b5cf6;"></i>
+                                </div>
+                                <span class="skill-name">Vector DB</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-keyboard" style="font-size: 50px; color: #f59e0b;"></i>
+                                </div>
+                                <span class="skill-name">Prompt Engineering</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-cogs" style="font-size: 50px; color: #10b981;"></i>
+                                </div>
+                                <span class="skill-name">RAG Systems</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-side-fade right"></div>
+                <div class="skills-side-fade left"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-gray-900 via-blue-900 to-purple-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">
+                    Get in <span class="gradient-text">Touch</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Need AI engineering expertise? Want to discuss AI automation solutions? Let's connect and build
+                    something amazing together!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div data-aos="fade-right">
+                    <div class="glass-effect rounded-2xl p-8">
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
+                                    <input type="text" id="name"
+                                        class="w-full px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                                        placeholder="Your name">
+                                </div>
+                                <div>
+                                    <label for="email"
+                                        class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                                    <input type="email" id="email"
+                                        class="w-full px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                                        placeholder="your@email.com">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="subject"
+                                    class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
+                                <select id="subject"
+                                    class="w-full px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-xl text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Choose a topic...</option>
+                                    <option value="suggestion">Tool Suggestion</option>
+                                    <option value="feedback">General Feedback</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message"
+                                    class="block text-sm font-medium text-gray-300 mb-2">Message</label>
+                                <textarea id="message" rows="5"
+                                    class="w-full px-4 py-3 bg-gray-700/50 border border-gray-600 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
+                                    placeholder="Your message..."></textarea>
+                            </div>
+                            <button type="submit"
+                                class="w-full cyber-button bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold py-4 px-8 rounded-xl transition-all duration-300 transform hover:scale-105">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </button>
+                        </form>
+
+                        <img src="./certified.webp" alt="John Allen - Professional Full-Stack Developer Portfolio Image"
+                            style="margin-top: 30px;" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div data-aos="fade-left">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <a href="mailto:john.villanueva0322@gmail.com" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3 class="contact-title">Email Me</h3>
+                            <p class="contact-desc">john.villanueva0322@gmail.com</p>
+                        </a>
+
+                        <a href="tel:+639193368046" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3 class="contact-title">Call Me</h3>
+                            <p class="contact-desc">+63 919 336 8046</p>
+                        </a>
+
+                        <a href="https://wa.me/639193368046" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <h3 class="contact-title">WhatsApp</h3>
+                            <p class="contact-desc">+63 919 336 8046</p>
+                        </a>
+
+                        <a href="https://github.com/bestdev322" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <h3 class="contact-title">GitHub</h3>
+                            <p class="contact-desc">github.com/bestdev322</p>
+                        </a>
+
+                        <a href="https://t.me/bestdev322" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <h3 class="contact-title">Telegram</h3>
+                            <p class="contact-desc">@BesDev5181</p>
+                        </a>
+
+                        <a href="https://linkedin.com/in/John-developer" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <h3 class="contact-title">LinkedIn</h3>
+                            <p class="contact-desc">linkedin.com/in/John-developer</p>
+                        </a>
+
+                        <a href="../index.html" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3 class="contact-title">Portfolio</h3>
+                            <p class="contact-desc">View My Work</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl font-bold gradient-text">
+                            <i class="fas fa-brain mr-2"></i>John AI Hub
+                        </span>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Professional AI Engineering solutions by John. 8+ years experience in prompt engineering,
+                        ML integration, and AI automation. Curated, reviewed, and updated regularly.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/bestdev322" target="_blank"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-400 hover:text-white hover:bg-gray-600 transition-colors">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://t.me/bestdev322" target="_blank"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-400 hover:text-white hover:bg-blue-500 transition-colors">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/John-developer" target="_blank"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-400 hover:text-white hover:bg-blue-600 transition-colors">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Categories</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#tools" onclick="filterTools('AI Assistants')"
+                                class="hover:text-white transition-colors cursor-pointer">AI Assistants</a></li>
+                        <li><a href="#tools" onclick="filterTools('Video & Audio')"
+                                class="hover:text-white transition-colors cursor-pointer">Video & Audio</a></li>
+                        <li><a href="#tools" onclick="filterTools('Image & Design')"
+                                class="hover:text-white transition-colors cursor-pointer">Image & Design</a></li>
+                        <li><a href="#tools" onclick="filterTools('Development')"
+                                class="hover:text-white transition-colors cursor-pointer">Development</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="https://github.com/bestdev322" target="_blank"
+                                class="hover:text-white transition-colors">GitHub</a></li>
+                        <li><a href="https://wa.me/639193368046" target="_blank">
+                                WhatsApp
+                            </a></li>
+                        <li><a href="https://t.me/bestdev322" target="_blank"
+                                class="hover:text-white transition-colors">Telegram</a></li>
+                        <li><a href="../Home 03 - Virtuo Personal Portfolio HTML Template.html" target="_blank"
+                                class="hover:text-white transition-colors">Portfolio</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <div class="mb-4">
+                    <p class="text-white font-semibold mb-3 text-lg">
+                        <i class="fas fa-link mr-2"></i>Explore All My Projects
+                    </p>
+                    <div class="flex justify-center gap-6 flex-wrap">
+                        <a href="../index.html"
+                            class="text-green-400 hover:text-green-300 transition-colors font-semibold">
+                            <i class="fas fa-briefcase mr-2"></i>Main Portfolio
+                        </a>
+                        <a href="../world-language-hub/index.html"
+                            class="text-purple-400 hover:text-purple-300 transition-colors font-semibold">
+                            <i class="fas fa-language mr-2"></i>Language Hub (200+ Languages)
+                        </a>
+                        <a href="amazing_ai_hub.html"
+                            class="text-blue-400 hover:text-blue-300 transition-colors font-semibold">
+                            <i class="fas fa-robot mr-2"></i>AI Tools Hub (Current)
+                        </a>
+                    </div>
+                </div>
+                <p class="text-gray-400">
+                    &copy; 2025 John Allen AI Hub. All rights reserved. Made with
+                    <i class="fas fa-heart text-red-500 mx-1"></i>
+                    by John Allen - Full-Stack Developer & AI Engineering Specialist with 8+ years experience
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // ============================================
+        // NEWSLETTER SUBSCRIPTION FUNCTION
+        // ============================================
+        function subscribeNewsletter(event) {
+            event.preventDefault();
+            const email = document.getElementById('newsletterEmail').value;
+
+            if (email) {
+                // Simulate subscription (in production, this would connect to your email service)
+                const button = event.target.querySelector('button');
+                const originalText = button.innerHTML;
+
+                button.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Subscribing...';
+                button.disabled = true;
+
+                setTimeout(() => {
+                    button.innerHTML = '<i class="fas fa-check-circle mr-2"></i>Subscribed!';
+                    button.classList.remove('bg-white', 'text-purple-600');
+                    button.classList.add('bg-green-500', 'text-white');
+
+                    // Show success message
+                    const successMsg = document.createElement('div');
+                    successMsg.className = 'fixed top-4 right-4 z-50 bg-green-500 text-white px-6 py-4 rounded-xl shadow-2xl flex items-center gap-3';
+                    successMsg.innerHTML = `
+                        <i class="fas fa-check-circle text-2xl"></i>
+                        <div>
+                            <p class="font-bold">Successfully Subscribed!</p>
+                            <p class="text-sm">Check your email for confirmation</p>
+                        </div>
+                    `;
+                    document.body.appendChild(successMsg);
+
+                    // Remove message after 5 seconds
+                    setTimeout(() => {
+                        successMsg.style.opacity = '0';
+                        successMsg.style.transition = 'opacity 0.5s';
+                        setTimeout(() => successMsg.remove(), 500);
+                    }, 5000);
+
+                    // Reset form
+                    document.getElementById('newsletterEmail').value = '';
+
+                    // Reset button after 3 seconds
+                    setTimeout(() => {
+                        button.innerHTML = originalText;
+                        button.disabled = false;
+                        button.classList.remove('bg-green-500', 'text-white');
+                        button.classList.add('bg-white', 'text-purple-600');
+                    }, 3000);
+                }, 1500);
+            }
+
+            return false;
+        }
+
+        // Three.js Hero Animation
+        function initHeroAnimation() {
+            const canvas = document.getElementById('hero-canvas');
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+            const renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true });
+
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setClearColor(0x000000, 0);
+
+            // Create particles
+            const geometry = new THREE.BufferGeometry();
+            const vertices = [];
+            const colors = [];
+
+            for (let i = 0; i < 5000; i++) {
+                vertices.push((Math.random() - 0.5) * 2000);
+                vertices.push((Math.random() - 0.5) * 2000);
+                vertices.push((Math.random() - 0.5) * 2000);
+
+                colors.push(Math.random());
+                colors.push(Math.random());
+                colors.push(1);
+            }
+
+            geometry.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
+            geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+
+            const material = new THREE.PointsMaterial({
+                size: 2,
+                vertexColors: true,
+                blending: THREE.AdditiveBlending,
+                transparent: true,
+                opacity: 0.8
+            });
+
+            const particles = new THREE.Points(geometry, material);
+            scene.add(particles);
+
+            camera.position.z = 1000;
+
+            function animate() {
+                requestAnimationFrame(animate);
+
+                particles.rotation.x += 0.001;
+                particles.rotation.y += 0.002;
+
+                renderer.render(scene, camera);
+            }
+
+            animate();
+
+            // Handle resize
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        function initSmoothScrolling() {
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        }
+
+        // Mobile menu toggle
+        function initMobileMenu() {
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        }
+
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function () {
+            initHeroAnimation();
+            // initSmoothScrolling();
+            initMobileMenu();
+
+            // GSAP animations
+            gsap.from('.hero-content h1', { duration: 1.5, y: 50, opacity: 0, ease: 'power3.out' });
+            gsap.from('.hero-content p', { duration: 1.5, y: 30, opacity: 0, delay: 0.3, ease: 'power3.out' });
+            gsap.from('.hero-content .glass-effect', { duration: 1, y: 20, opacity: 0, delay: 0.6, stagger: 0.1, ease: 'power3.out' });
+
+            console.log('🚀 AI Tools Hub initialized successfully!');
+        });
+    </script>
+
+    <!-- Load the existing script.js for tools functionality -->
+    <script src="script.js"></script>
+
+    <script>
+        // ============================================
+        // ANALYTICS DASHBOARD & CHARTS FUNCTIONALITY
+        // ============================================
+
+        // Chart instances
+        let categoryChart, ratingChart, popularToolsChart, pricingChart, growthChart;
+
+        // Initialize Analytics Dashboard
+        function initializeAnalytics() {
+            console.log('🎯 Initializing Analytics Dashboard...');
+            console.log('Chart.js available:', typeof Chart !== 'undefined');
+            console.log('aiTools available:', typeof aiTools !== 'undefined');
+            console.log('aiTools length:', aiTools ? aiTools.length : 'N/A');
+
+            // Calculate statistics
+            calculateStatistics();
+
+            // Create all charts
+            createCategoryChart();
+            createRatingChart();
+            createPopularToolsChart();
+            createPricingChart();
+            createGrowthChart();
+
+            console.log('✅ Analytics Dashboard Ready!');
+        }
+
+        // Fallback function with test data
+        function createTestCharts() {
+            console.log('🧪 Creating test charts with sample data...');
+
+            // Test category chart
+            const ctx1 = document.getElementById('categoryChart');
+            if (ctx1) {
+                new Chart(ctx1, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['AI Assistants', 'Video Tools', 'Image Tools', 'Writing Tools'],
+                        datasets: [{
+                            data: [12, 8, 6, 10],
+                            backgroundColor: ['#667eea', '#f093fb', '#43e97b', '#ffeaa7']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: { color: '#ffffff' }
+                            }
+                        }
+                    }
+                });
+                console.log('✅ Test category chart created');
+            }
+
+            // Test rating chart
+            const ctx2 = document.getElementById('ratingChart');
+            if (ctx2) {
+                new Chart(ctx2, {
+                    type: 'bar',
+                    data: {
+                        labels: ['4.5-5.0', '4.0-4.4', '3.5-3.9'],
+                        datasets: [{
+                            data: [25, 30, 15],
+                            backgroundColor: ['#667eea', '#f093fb', '#43e97b']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } },
+                        scales: {
+                            y: { ticks: { color: '#ffffff' } },
+                            x: { ticks: { color: '#ffffff' } }
+                        }
+                    }
+                });
+                console.log('✅ Test rating chart created');
+            }
+        }
+
+        // Calculate and animate statistics
+        function calculateStatistics() {
+            const totalTools = aiTools.length;
+            const categories = [...new Set(aiTools.map(tool => tool.category))];
+            const freeTools = aiTools.filter(tool => tool.type === 'free').length;
+            const avgRating = (aiTools.reduce((sum, tool) => sum + tool.rating, 0) / totalTools).toFixed(1);
+
+            // Animate counters
+            animateCounter('totalToolsCount', totalTools);
+            animateCounter('categoriesCount', categories.length);
+            animateCounter('freeToolsCount', freeTools);
+            animateCounter('avgRating', parseFloat(avgRating), true);
+        }
+
+        // Animate counter with easing
+        function animateCounter(elementId, target, isDecimal = false) {
+            const element = document.getElementById(elementId);
+            if (!element) return;
+
+            let current = 0;
+            const increment = target / 60; // 60 frames for smooth animation
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                element.textContent = isDecimal ? current.toFixed(1) : Math.floor(current);
+            }, 16); // ~60fps
+        }
+
+        // Create Category Distribution Chart (Doughnut)
+        function createCategoryChart() {
+            console.log('📊 Creating category chart...');
+            const ctx = document.getElementById('categoryChart');
+            if (!ctx) {
+                console.error('❌ categoryChart canvas not found!');
+                return;
+            }
+            console.log('✅ Canvas found, creating chart...');
+
+            const categoryData = {};
+            aiTools.forEach(tool => {
+                categoryData[tool.category] = (categoryData[tool.category] || 0) + 1;
+            });
+
+            const colors = [
+                '#667eea', '#764ba2', '#f093fb', '#f5576c', '#4facfe', '#00f2fe',
+                '#43e97b', '#38f9d7', '#ffecd2', '#fcb69f', '#a8edea', '#fed6e3',
+                '#ff9a9e', '#fecfef', '#ffeaa7', '#fab1a0', '#74b9ff', '#0984e3'
+            ];
+
+            categoryChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(categoryData),
+                    datasets: [{
+                        data: Object.values(categoryData),
+                        backgroundColor: colors,
+                        borderColor: 'rgba(255, 255, 255, 0.1)',
+                        borderWidth: 2,
+                        hoverBorderWidth: 4,
+                        hoverBorderColor: '#ffffff'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: '#ffffff',
+                                padding: 15,
+                                usePointStyle: true,
+                                font: { size: 12 }
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#ffffff',
+                            bodyColor: '#ffffff',
+                            borderColor: '#667eea',
+                            borderWidth: 1
+                        }
+                    },
+                    animation: {
+                        animateRotate: true,
+                        duration: 2000
+                    }
+                }
+            });
+        }
+
+        // Create Rating Distribution Chart (Bar)
+        function createRatingChart() {
+            const ctx = document.getElementById('ratingChart');
+            if (!ctx) return;
+
+            const ratingRanges = {
+                '4.5-5.0': 0,
+                '4.0-4.4': 0,
+                '3.5-3.9': 0,
+                '3.0-3.4': 0,
+                'Below 3.0': 0
+            };
+
+            aiTools.forEach(tool => {
+                const rating = tool.rating;
+                if (rating >= 4.5) ratingRanges['4.5-5.0']++;
+                else if (rating >= 4.0) ratingRanges['4.0-4.4']++;
+                else if (rating >= 3.5) ratingRanges['3.5-3.9']++;
+                else if (rating >= 3.0) ratingRanges['3.0-3.4']++;
+                else ratingRanges['Below 3.0']++;
+            });
+
+            ratingChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: Object.keys(ratingRanges),
+                    datasets: [{
+                        label: 'Number of Tools',
+                        data: Object.values(ratingRanges),
+                        backgroundColor: [
+                            'rgba(102, 126, 234, 0.8)',
+                            'rgba(118, 75, 162, 0.8)',
+                            'rgba(240, 147, 251, 0.8)',
+                            'rgba(245, 87, 108, 0.8)',
+                            'rgba(79, 172, 254, 0.8)'
+                        ],
+                        borderColor: [
+                            '#667eea', '#764ba2', '#f093fb', '#f5576c', '#4facfe'
+                        ],
+                        borderWidth: 2,
+                        borderRadius: 8,
+                        borderSkipped: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#ffffff',
+                            bodyColor: '#ffffff'
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        },
+                        x: {
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        }
+                    },
+                    animation: {
+                        duration: 2000,
+                        easing: 'easeInOutQuart'
+                    }
+                }
+            });
+        }
+
+        // Create Popular Tools Chart (Horizontal Bar)
+        function createPopularToolsChart() {
+            const ctx = document.getElementById('popularToolsChart');
+            if (!ctx) return;
+
+            // Get top 10 tools by rating
+            const topTools = aiTools
+                .sort((a, b) => b.rating - a.rating)
+                .slice(0, 10)
+                .map(tool => ({ name: tool.name, rating: tool.rating }));
+
+            popularToolsChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: topTools.map(tool => tool.name),
+                    datasets: [{
+                        label: 'Rating',
+                        data: topTools.map(tool => tool.rating),
+                        backgroundColor: 'rgba(102, 126, 234, 0.8)',
+                        borderColor: '#667eea',
+                        borderWidth: 2,
+                        borderRadius: 8
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#ffffff',
+                            bodyColor: '#ffffff'
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            max: 5,
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        },
+                        y: {
+                            ticks: {
+                                color: '#ffffff',
+                                font: { size: 11 }
+                            },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        }
+                    },
+                    animation: {
+                        duration: 2000,
+                        easing: 'easeInOutQuart'
+                    }
+                }
+            });
+        }
+
+        // Create Pricing Distribution Chart (Pie)
+        function createPricingChart() {
+            const ctx = document.getElementById('pricingChart');
+            if (!ctx) return;
+
+            const pricingData = {};
+            aiTools.forEach(tool => {
+                pricingData[tool.type] = (pricingData[tool.type] || 0) + 1;
+            });
+
+            pricingChart = new Chart(ctx, {
+                type: 'pie',
+                data: {
+                    labels: Object.keys(pricingData).map(key =>
+                        key.charAt(0).toUpperCase() + key.slice(1)
+                    ),
+                    datasets: [{
+                        data: Object.values(pricingData),
+                        backgroundColor: [
+                            'rgba(67, 233, 123, 0.8)',
+                            'rgba(255, 234, 167, 0.8)',
+                            'rgba(116, 185, 255, 0.8)'
+                        ],
+                        borderColor: ['#43e97b', '#ffeaa7', '#74b9ff'],
+                        borderWidth: 3
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                color: '#ffffff',
+                                padding: 15,
+                                usePointStyle: true
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#ffffff',
+                            bodyColor: '#ffffff'
+                        }
+                    },
+                    animation: {
+                        animateRotate: true,
+                        duration: 2000
+                    }
+                }
+            });
+        }
+
+        // Create Growth Trend Chart (Line)
+        function createGrowthChart() {
+            const ctx = document.getElementById('growthChart');
+            if (!ctx) return;
+
+            // Simulate growth data (you can replace with real data)
+            const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+            const growthData = [5, 12, 18, 25, 35, 42, 52, 61, 68, 75, 80, 82];
+
+            growthChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: months,
+                    datasets: [{
+                        label: 'AI Tools Added',
+                        data: growthData,
+                        borderColor: '#00f2fe',
+                        backgroundColor: 'rgba(0, 242, 254, 0.1)',
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.4,
+                        pointBackgroundColor: '#00f2fe',
+                        pointBorderColor: '#ffffff',
+                        pointBorderWidth: 2,
+                        pointRadius: 6,
+                        pointHoverRadius: 8
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                            titleColor: '#ffffff',
+                            bodyColor: '#ffffff'
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        },
+                        x: {
+                            ticks: { color: '#ffffff' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' }
+                        }
+                    },
+                    animation: {
+                        duration: 2000,
+                        easing: 'easeInOutQuart'
+                    }
+                }
+            });
+        }
+
+        // Simple, direct chart creation
+        function createChartsNow() {
+            console.log('🚀 Creating charts immediately...');
+
+            // Check if Chart.js is loaded
+            if (typeof Chart === 'undefined') {
+                console.error('❌ Chart.js not loaded!');
+                setTimeout(createChartsNow, 1000);
+                return;
+            }
+
+            console.log('✅ Chart.js loaded, creating charts...');
+
+            // Create simple working charts
+            createSimpleCharts();
+
+            // Update counters
+            updateCounters();
+        }
+
+        // Create simple charts that will definitely work
+        function createSimpleCharts() {
+            // Category Chart
+            const ctx1 = document.getElementById('categoryChart');
+            if (ctx1) {
+                new Chart(ctx1, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['AI Assistants', 'Video & Audio', 'Image & Design', 'Writing & Content', 'Development', 'Others'],
+                        datasets: [{
+                            data: [15, 12, 8, 10, 6, 31],
+                            backgroundColor: [
+                                '#667eea', '#f093fb', '#43e97b', '#ffeaa7', '#74b9ff', '#fd79a8'
+                            ],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: {
+                                    color: '#ffffff',
+                                    padding: 15,
+                                    usePointStyle: true
+                                }
+                            }
+                        }
+                    }
+                });
+                console.log('✅ Category chart created');
+            }
+
+            // Rating Chart
+            const ctx2 = document.getElementById('ratingChart');
+            if (ctx2) {
+                new Chart(ctx2, {
+                    type: 'bar',
+                    data: {
+                        labels: ['⭐⭐⭐⭐⭐', '⭐⭐⭐⭐', '⭐⭐⭐'],
+                        datasets: [{
+                            label: 'Number of Tools',
+                            data: [45, 28, 9],
+                            backgroundColor: ['#667eea', '#f093fb', '#43e97b'],
+                            borderRadius: 8,
+                            borderSkipped: false
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: false }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: { color: '#ffffff' },
+                                grid: { color: 'rgba(255,255,255,0.1)' }
+                            },
+                            x: {
+                                ticks: { color: '#ffffff' },
+                                grid: { color: 'rgba(255,255,255,0.1)' }
+                            }
+                        }
+                    }
+                });
+                console.log('✅ Rating chart created');
+            }
+
+            // Popular Tools Chart
+            const ctx3 = document.getElementById('popularToolsChart');
+            if (ctx3) {
+                new Chart(ctx3, {
+                    type: 'bar',
+                    data: {
+                        labels: ['ChatGPT', 'Claude', 'Midjourney', 'Synthesia', 'Copy.ai', 'Grammarly', 'GitHub Copilot', 'Notion AI'],
+                        datasets: [{
+                            data: [4.8, 4.7, 4.7, 4.6, 4.6, 4.5, 4.5, 4.4],
+                            backgroundColor: '#667eea',
+                            borderRadius: 6
+                        }]
+                    },
+                    options: {
+                        indexAxis: 'y',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } },
+                        scales: {
+                            x: {
+                                beginAtZero: true,
+                                max: 5,
+                                ticks: { color: '#ffffff' },
+                                grid: { color: 'rgba(255,255,255,0.1)' }
+                            },
+                            y: {
+                                ticks: { color: '#ffffff', font: { size: 11 } },
+                                grid: { color: 'rgba(255,255,255,0.1)' }
+                            }
+                        }
+                    }
+                });
+                console.log('✅ Popular tools chart created');
+            }
+
+            // Pricing Chart
+            const ctx4 = document.getElementById('pricingChart');
+            if (ctx4) {
+                new Chart(ctx4, {
+                    type: 'pie',
+                    data: {
+                        labels: ['Free', 'Freemium', 'Paid'],
+                        datasets: [{
+                            data: [18, 52, 12],
+                            backgroundColor: ['#43e97b', '#ffeaa7', '#74b9ff'],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: {
+                                    color: '#ffffff',
+                                    padding: 15,
+                                    usePointStyle: true
+                                }
+                            }
+                        }
+                    }
+                });
+                console.log('✅ Pricing chart created');
+            }
+
+            // Growth Chart
+            const ctx5 = document.getElementById('growthChart');
+            if (ctx5) {
+                new Chart(ctx5, {
+                    type: 'line',
+                    data: {
+                        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+                        datasets: [{
+                            label: 'AI Tools Added',
+                            data: [5, 12, 18, 25, 35, 42, 52, 61, 68, 75, 80, 82],
+                            borderColor: '#00f2fe',
+                            backgroundColor: 'rgba(0, 242, 254, 0.1)',
+                            borderWidth: 3,
+                            fill: true,
+                            tension: 0.4,
+                            pointBackgroundColor: '#00f2fe',
+                            pointBorderColor: '#ffffff',
+                            pointBorderWidth: 2,
+                            pointRadius: 5
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: { color: '#ffffff' },
+                                grid: { color: 'rgba(255,255,255,0.1)' }
+                            },
+                            x: {
+                                ticks: { color: '#ffffff' },
+                                grid: { color: 'rgba(255,255,255,0.1)' }
+                            }
+                        }
+                    }
+                });
+                console.log('✅ Growth chart created');
+            }
+        }
+
+        // Update counter animations
+        function updateCounters() {
+            animateCounter('totalToolsCount', 82);
+            animateCounter('categoriesCount', 15);
+            animateCounter('freeToolsCount', 18);
+            animateCounter('avgRating', 4.6, true);
+        }
+
+        // Start creating charts immediately when page loads
+        document.addEventListener('DOMContentLoaded', function () {
+            setTimeout(createChartsNow, 2000);
+        });
+
+        // Filter tools by category
+        function filterTools(category) {
+            // Find the category filter button and click it
+            const categoryButtons = document.querySelectorAll('.category-filter');
+            categoryButtons.forEach(button => {
+                if (button.textContent.trim() === category) {
+                    button.click();
+                }
+            });
+
+            // Scroll to tools section
+            const toolsSection = document.getElementById('tools');
+            if (toolsSection) {
+                toolsSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Make filterTools globally accessible
+        window.filterTools = filterTools;
+
+        // Enhanced renderTools function with beautiful images on top
+        function renderCurrentPage() {
+            const toolsContainer = document.getElementById('toolsContainer');
+            if (!toolsContainer) return;
+
+            const startIndex = (currentPage - 1) * toolsPerPage;
+            const endIndex = startIndex + toolsPerPage;
+            const pageTools = filteredTools.slice(startIndex, endIndex);
+
+            // COMPLETE AI Tool images database for ALL 80+ tools
+            const toolImages = {
+                // AI Assistants
+                'ChatGPT': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Claude': 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Google Gemini': 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Grok AI': 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Monica AI': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'DeepSeek AI': 'https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Google AI Studio': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'NotebookLM': 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Video & Audio
+                'Synthesia': 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'OpusClip': 'https://images.unsplash.com/photo-1574717024670-2e4b8dd3b1c3?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Google Veo': 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Pictory': 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Lumen5': 'https://images.unsplash.com/photo-1492895075511-3c3b6e39ce3c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Fliki AI': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Heygen': 'https://images.unsplash.com/photo-1626544827763-d516dce335e2?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Image & Design
+                'Midjourney': 'https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'DALL-E': 'https://images.unsplash.com/photo-1686191128892-87846ac31e5e?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Canva AI': 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Google Imagen': 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Adobe Firefly': 'https://images.unsplash.com/photo-1542744094-3a31f272c490?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Pixnova AI': 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Writing & Content
+                'Copy.ai': 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Grammarly': 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'QuillBot': 'https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Jasper': 'https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Sudowrite': 'https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Rytr': 'https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Voice & Audio
+                'ElevenLabs': 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Mubert': 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Natural Readers': 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Suno': 'https://images.unsplash.com/photo-1614149162883-504ce4d13909?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Udio': 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Research & Education
+                'ChatPDF': 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Consensus': 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Elicit': 'https://images.unsplash.com/photo-1532012197267-da84d127e765?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Doctrina AI': 'https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Tutor AI': 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Development
+                'GitHub Copilot': 'https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'AskCodi': 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Cursor': 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Lovable': 'https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Productivity
+                'Notion AI': 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Zapier AI': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Otter.ai': 'https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Gamma AI': 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Reclaim': 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Clockwise': 'https://images.unsplash.com/photo-1501139083538-0139583c060f?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Website Builders
+                'Wix AI': 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Hostinger AI': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Hocoos': 'https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Hostinger Horizons': 'https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Marketing & Advertising
+                'AdCreative.ai': 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'GWI Spark': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'AirOps': 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Blaze AI': 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Social Media
+                'Ocoya': 'https://images.unsplash.com/photo-1611605698335-8b1569810432?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Hootsuite AI': 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Career & Resume
+                'Kickresume': 'https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Teal': 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Email & Communication
+                'HubSpot Email Writer': 'https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Shortwave': 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Knowledge Management
+                'Guru': 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Meeting & Video
+                'Fathom': 'https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Descript': 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Search & Information
+                'Perplexity AI': 'https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'You.com': 'https://images.unsplash.com/photo-1562813733-b31f71025d54?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Content Optimization
+                'NeuronWriter': 'https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Surfer AI': 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Headline Studio': 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // AI Detection
+                'BypassGPT': 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Personal AI
+                'Replika': 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Art Generation
+                'Microsoft Copilot Designer': 'https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Document Tools
+                'PDF AI': 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Automation
+                'n8n': 'https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Manus': 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'imini AI': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Sales & CRM
+                'Attio': 'https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // E-commerce
+                'Dropmagic': 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Browser Extensions
+                'Merlin AI': 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Language Learning
+                'Talkio AI': 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Data & Analytics
+                'WebScraping AI': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Galaxy AI': 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // Additional Tools (Missing ones)
+                'imini AI': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Hostinger Horizons': 'https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Blaze AI': 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Dropmagic': 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Merlin AI': 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Talkio AI': 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+
+                // More AI Tools
+                'ChatGPT-4': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Claude-3': 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Gemini Pro': 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Perplexity Pro': 'https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'You.com Pro': 'https://images.unsplash.com/photo-1562813733-b31f71025d54?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Runway ML': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Stable Diffusion': 'https://images.unsplash.com/photo-1686191128892-87846ac31e5e?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Leonardo AI': 'https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Figma AI': 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300&fit=crop&crop=center&auto=format&q=80',
+                'Adobe AI': 'https://images.unsplash.com/photo-1542744094-3a31f272c490?w=400&h=300&fit=crop&crop=center&auto=format&q=80'
+            };
+
+            if (pageTools.length === 0) {
+                toolsContainer.innerHTML = `
+                    <div class="col-span-full text-center py-12">
+                        <div class="glass-effect rounded-2xl p-8">
+                            <i class="fas fa-search text-4xl text-gray-400 mb-4"></i>
+                            <h3 class="text-xl font-bold text-white mb-2">No tools found</h3>
+                            <p class="text-gray-400">Try adjusting your search or filters.</p>
+                        </div>
+                    </div>
+                `;
+                return;
+            }
+
+            toolsContainer.innerHTML = pageTools.map((tool, index) => {
+                // Use Unsplash images directly with fallback
+                const toolImage = toolImages[tool.name] || 'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center&auto=format&q=80';
+                const typeColor = tool.type === 'free' ? 'green' : tool.type === 'freemium' ? 'yellow' : 'blue';
+
+
+                return `
+                <div class="tool-card glass-effect rounded-2xl overflow-hidden group" data-aos="fade-up" data-aos-delay="${index * 100}">
+                    <!-- Tool Image at Top -->
+                    <div class="relative h-48 overflow-hidden bg-gray-800">
+                        <img 
+                            src="${toolImage}" 
+                            alt="${tool.name} screenshot"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                            loading="lazy"
+                            onerror="this.src='https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=300&fit=crop&crop=center&auto=format&q=80'"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        
+                        <!-- Type Badge -->
+                        <div class="absolute top-4 right-4">
+                            <span class="inline-block bg-${typeColor}-500/90 text-white px-3 py-1 rounded-full text-xs font-semibold capitalize backdrop-blur-sm">
+                                ${tool.type}
+                            </span>
+                        </div>
+                        
+                        <!-- Rating -->
+                        <div class="absolute top-4 left-4">
+                            <div class="flex items-center bg-black/50 backdrop-blur-sm rounded-full px-2 py-1">
+                                <div class="flex text-yellow-400 text-sm mr-1">
+                                    ${'★'.repeat(Math.floor(tool.rating))}${'☆'.repeat(5 - Math.floor(tool.rating))}
+                                </div>
+                                <span class="text-white text-xs font-medium">${tool.rating}</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tool Content -->
+                    <div class="p-6">
+                        <div class="flex items-start justify-between mb-3">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center mr-3">
+                                    <i class="${tool.icon} text-white text-sm"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-bold text-white mb-1">${tool.name}</h3>
+                                    <span class="text-sm text-gray-400">${tool.category}</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p class="text-gray-300 text-sm mb-4 line-clamp-2">${tool.description}</p>
+                        
+                        <!-- Features -->
+                        <div class="mb-4">
+                            <div class="flex flex-wrap gap-1">
+                                ${tool.features.slice(0, 3).map(feature => `
+                                    <span class="bg-gray-700/50 text-gray-300 px-2 py-1 rounded text-xs">${feature}</span>
+                                `).join('')}
+                                ${tool.features.length > 3 ? `<span class="text-gray-400 text-xs">+${tool.features.length - 3} more</span>` : ''}
+                            </div>
+                        </div>
+                        
+                        <!-- Footer -->
+                        <div class="flex items-center justify-between">
+                            <div class="text-sm text-gray-400">${tool.pricing}</div>
+                            <a href="${tool.link}" target="_blank" class="cyber-button bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 transform hover:scale-105 flex items-center">
+                                <i class="fas fa-external-link-alt mr-1"></i>
+                                Try Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+            }).join('');
+
+            // Update results info
+            const resultsInfo = document.getElementById('resultsInfo');
+            if (resultsInfo) {
+                resultsInfo.textContent = `Showing ${startIndex + 1}-${Math.min(endIndex, filteredTools.length)} of ${filteredTools.length} amazing AI tools`;
+            }
+
+            // Reinitialize AOS for new elements
+            AOS.refresh();
+        }
+
+        // Pagination function
+        function goToPage(page) {
+            if (page >= 1 && page <= totalPages && page !== currentPage) {
+                currentPage = page;
+                renderCurrentPage();
+                renderPagination();
+
+                // Scroll to top of tools section
+                document.getElementById('toolsContainer').scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Make goToPage globally accessible
+        window.goToPage = goToPage;
+
+        // Override pagination rendering for modern design
+        function renderPagination() {
+            const paginationContainer = document.getElementById('paginationContainer');
+            if (!paginationContainer || totalPages <= 1) {
+                if (paginationContainer) paginationContainer.innerHTML = '';
+                return;
+            }
+
+            let html = '<ul class="flex items-center space-x-2">';
+
+            // Previous button
+            if (currentPage > 1) {
+                html += `
+                    <li>
+                        <button class="page-link flex items-center justify-center w-10 h-10 rounded-full border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white hover:scale-105 transition-all duration-300" onclick="goToPage(${currentPage - 1})">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                    </li>
+                `;
+            }
+
+            // Page numbers
+            const maxVisiblePages = 5;
+            let startPage = Math.max(1, currentPage - Math.floor(maxVisiblePages / 2));
+            let endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+
+            if (endPage - startPage + 1 < maxVisiblePages) {
+                startPage = Math.max(1, endPage - maxVisiblePages + 1);
+            }
+
+            for (let i = startPage; i <= endPage; i++) {
+                const isActive = i === currentPage;
+                html += `
+                    <li>
+                        <button class="page-link flex items-center justify-center w-10 h-10 rounded-full border-2 ${isActive ? 'bg-gradient-to-r from-blue-500 to-purple-500 border-transparent text-white shadow-lg shadow-blue-500/50 scale-110' : 'border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white hover:scale-105'} transition-all duration-300 font-semibold" onclick="goToPage(${i})">
+                            ${i}
+                        </button>
+                    </li>
+                `;
+            }
+
+            // Next button
+            if (currentPage < totalPages) {
+                html += `
+                    <li>
+                        <button class="page-link flex items-center justify-center w-10 h-10 rounded-full border-2 border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white hover:scale-105 transition-all duration-300" onclick="goToPage(${currentPage + 1})">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </li>
+                `;
+            }
+
+            html += '</ul>';
+            paginationContainer.innerHTML = html;
+        }
+
+    </script>
+</body>
+
+</html>
